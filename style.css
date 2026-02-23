@@ -1,0 +1,44 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #53c8e0;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#reloadBtn {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background-color: #10bb07;
+    color: rgb(239, 245, 242);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#reloadBtn:hover {
+    background-color: #0056b3;
+}
+
+#userContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.user-card {
+    background: rgb(244, 91, 168);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
